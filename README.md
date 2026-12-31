@@ -5,8 +5,7 @@
 <p align="center">
   <a href="https://cccqaq.github.io/PostCam.github.io/">Project Page</a> &nbsp;|&nbsp;
   <a href="https://huggingface.co/CCQAQ/PostCam">Hugging Face</a> &nbsp;|&nbsp;
-  <a href="https://arxiv.org/abs/2511.17185">arXiv:2511.17185</a> &nbsp;|&nbsp;
-  <a href="#citation">BibTeX</a>
+  <a href="https://arxiv.org/abs/2511.17185">arXiv:2511.17185</a>
 </p>
 
 <p align="center">
@@ -169,21 +168,6 @@ bash run_pipeline.sh \
 ```
 
 This is useful when generating multiple camera trajectories for the same input videos.
-
-## Citation
-
-```bibtex
-@article{chen2025postcam,
-  title   = {{PostCam}: Camera-Controllable Novel-View Video Generation
-             with Query-Shared Cross-Attention},
-  author  = {Chen, Yipeng and Ye, Zhichao and Fan, Zhenzhou and Chen, Xinyu
-             and Zhang, Xiaoyu and Liu, Jialin and Wang, Nan
-             and Zhang, Guofeng and Liu, Haomin},
-  journal = {arXiv preprint arXiv:2511.17185},
-  year    = {2025},
-  url     = {https://arxiv.org/abs/2511.17185}
-}
-```
 
 ## License
 
